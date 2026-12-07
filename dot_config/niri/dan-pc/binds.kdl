@@ -16,4 +16,8 @@ binds {
     Mod+K  { focus-window-or-workspace-up; }
     Mod+J  { focus-window-or-workspace-down; }
 
+    Mod+Shift+H  { move-column-left-or-to-monitor-left; }
+    Mod+Shift+L  { move-column-right-or-to-monitor-right; }
+    Mod+Shift+K  { move-window-up-or-to-workspace-up; }
+    Mod+Shift+J  { move-window-down-or-to-workspace-down; }
 }
