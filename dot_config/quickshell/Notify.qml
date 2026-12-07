@@ -159,7 +159,7 @@ Scope {
             radius: 10
             color: Config.colors.bgDark
             border.width: 2
-            border.color: Config.colors.purple
+            border.color: Config.colors.fg
 
             ColumnLayout {
                 id: centerCol
