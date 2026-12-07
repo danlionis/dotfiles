@@ -294,6 +294,6 @@ binds {
     Mod+Shift+P { power-off-monitors; }
 
     Mod+S { spawn-sh "sh -c \"lio-launch-floating-terminal 'whispertube $(wl-paste)'\""; }
-    Mod+T { spawn-sh "sh -c \"lio-translate $(wl-paste)\""; }
+    Mod+T { spawn-sh "sh -c \"lio-translate $(wl-paste | tr -d '\n')\""; }
     // Mod+9 { spawn-sh "sh -c \"niri msg action focus-monitor DP-3 && niri msg action focus-workspace 1\""; }
 }

@@ -16,7 +16,7 @@ fi
 
 INPUT_TEXT="$*"
 
-ENCODED_TEXT=$(python3 -c "import urllib.parse, sys; print(urllib.parse.quote(sys.argv[1]))" "$INPUT_TEXT")
+ENCODED_TEXT=$(python3 -c "import urllib.parse, sys; print(urllib.parse.quote(sys.argv[1].replace('\n', '').replace('\r', '')))" "$INPUT_TEXT")
 
 FINAL_URL="https://translate.google.com/#auto|de|${ENCODED_TEXT}"
 
