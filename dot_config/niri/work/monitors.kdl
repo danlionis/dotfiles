@@ -7,3 +7,23 @@
 // }
 
 // spawn-sh-at-startup "kanshi"
+
+
+output "eDP-1" {
+    layout {
+        preset-column-widths {
+            proportion 0.5
+            proportion 1.0
+        }
+    }
+}
+
+output "Philips Consumer Electronics Company 49B2U6903 AU02607004352" {
+    layout {
+        preset-column-widths {
+            proportion 0.25
+            proportion 0.5
+        }
+        default-column-width { proportion 0.25; }
+    }
+}

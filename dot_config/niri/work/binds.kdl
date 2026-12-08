@@ -15,5 +15,6 @@ binds {
     Mod+Shift+J  { move-window-down-or-to-workspace-down; }
 
     Mod+Shift+Tab { move-workspace-to-monitor-next; }
+    Mod+Shift+Ctrl+Tab { move-window-to-monitor-next; }
     Mod+Tab { focus-monitor-next; }
 }
